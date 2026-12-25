@@ -1,0 +1,11 @@
+@"
+.env
+**/.env
+.venv/
+**/.venv/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+qdrant_data/
+"@ | Set-Content .gitignore

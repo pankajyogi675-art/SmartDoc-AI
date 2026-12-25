@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+python-dotenv
+google-genai
+qdrant-client
+pypdf
+cohere
+tiktoken
