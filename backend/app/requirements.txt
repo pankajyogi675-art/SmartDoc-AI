@@ -8,4 +8,4 @@ qdrant-client
 pypdf
 cohere
 tiktoken
-python-docxgit 
+python-docx
